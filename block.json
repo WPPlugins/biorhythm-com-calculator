@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "biorhythm-com/calculator",
+  "title": "Biorhythm calculator",
+  "category": "widgets",
+  "icon": "chart-line",
+  "description": "Biorhythm calculator by biorhythm.com – no cookies, no tracking.",
+  "keywords": ["biorhythm", "biorhythmus", "bioritmo", "biorritmo"],
+  "textdomain": "biorhythm-com-calculator",
+  "attributes": {
+    "lang": { "type": "string", "default": "" },
+    "height": { "type": "number", "default": 0 }
+  },
+  "supports": { "html": false, "align": ["wide", "full"] }
+}
